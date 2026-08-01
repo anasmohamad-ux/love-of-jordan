@@ -1,0 +1,15 @@
+#features path {
+    fill: #f3f4f6;
+    stroke: white;
+    stroke-width: 1;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+#features path:hover {
+    fill: #c1272d;
+}
+
+#features path.active {
+    fill: #8b1e24;
+}
